@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore practical learning paths for Git, Linux, Networking, Docker, Kubernetes and AWS.">
+
+    <meta name="author" content="House of DevOps">
+
+    <title>DevOps Learning Roadmap | House of DevOps</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Main JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Application Header -->
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a href="#" class="brand" aria-label="DevOps Learning Roadmap home">
+                <span class="brand-icon">H</span>
+                <span class="brand-name">House of DevOps</span>
+            </a>
+
+            <nav class="main-navigation" aria-label="Main navigation">
+                <a href="#learning-paths">Learning Paths</a>
+                <a href="#about">About</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main Application -->
+    <main class="app-container">
+
+        <!-- Roadmap Homepage -->
+        <section id="roadmap-view" class="roadmap-view">
+
+            <!-- Hero Section -->
+            <section class="hero-section">
+
+                <p class="hero-label">YOUR DEVOPS LEARNING JOURNEY</p>
+
+                <h1>DevOps Learning Roadmap</h1>
+
+                <p class="hero-description">
+                    Explore essential technologies, understand the fundamentals
+                    and build practical skills through structured learning paths.
+                </p>
+
+            </section>
+
+
+            <!-- Technology Learning Paths -->
+            <section id="learning-paths" class="learning-paths">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="section-label">EXPLORE TECHNOLOGIES</p>
+                        <h2>What do you want to learn?</h2>
+                    </div>
+
+                    <span class="path-count">06 Learning Paths</span>
+
+                </div>
+
+
+                <!-- Technology Cards Container -->
+                <div class="technology-grid">
+
+                    <!-- Git and GitHub -->
+                    <button class="technology-card"
+                        type="button"
+                        data-topic="git">
+
+                        <span class="card-number">01</span>
+
+                        <span class="card-icon" aria-hidden="true">01</span>
+
+                        <span class="card-content">
+                            <span class="card-title">Git & GitHub</span>
+
+                            <span class="card-description">
+                                Understand version control, manage code
+                                changes and collaborate with developers.
+                            </span>
+                        </span>
+
+                        <span class="card-arrow" aria-hidden="true">→</span>
+
+                    </button>
+
+
+                    <!-- Linux -->
+                    <button class="technology-card"
+                        type="button"
+                        data-topic="linux">
+
+                        <span class="card-number">02</span>
+
+                        <span class="card-icon" aria-hidden="true">02</span>
+
+                        <span class="card-content">
+                            <span class="card-title">Linux</span>
+
+                            <span class="card-description">
+                                Learn the Linux operating system,
+                                terminal commands and system administration.
+                            </span>
+                        </span>
+
+                        <span class="card-arrow" aria-hidden="true">→</span>
+
+                    </button>
+
+
+                    <!-- Networking -->
+                    <button class="technology-card"
+                        type="button"
+                        data-topic="networking">
+
+                        <span class="card-number">03</span>
+
+                        <span class="card-icon" aria-hidden="true">03</span>
+
+                        <span class="card-content">
+                            <span class="card-title">Networking</span>
+
+                            <span class="card-description">
+                                Explore networking fundamentals,
+                                protocols, DNS, IP addressing and routing.
+                            </span>
+                        </span>
+
+                        <span class="card-arrow" aria-hidden="true">→</span>
+
+                    </button>
+
+
+                    <!-- Docker -->
+                    <button class="technology-card"
+                        type="button"
+                        data-topic="docker">
+
+                        <span class="card-number">04</span>
+
+                        <span class="card-icon" aria-hidden="true">04</span>
+
+                        <span class="card-content">
+                            <span class="card-title">Docker</span>
+
+                            <span class="card-description">
+                                Learn containerization, Docker images,
+                                containers and application deployment.
+                            </span>
+                        </span>
+
+                        <span class="card-arrow" aria-hidden="true">→</span>
+
+                    </button>
+
+
+                    <!-- Kubernetes -->
+                    <button class="technology-card"
+                        type="button"
+                        data-topic="kubernetes">
+
+                        <span class="card-number">05</span>
+
+                        <span class="card-icon" aria-hidden="true">05</span>
+
+                        <span class="card-content">
+                            <span class="card-title">Kubernetes</span>
+
+                            <span class="card-description">
+                                Understand container orchestration,
+                                clusters, workloads and deployments.
+                            </span>
+                        </span>
+
+                        <span class="card-arrow" aria-hidden="true">→</span>
+
+                    </button>
+
+
+                    <!-- AWS -->
+                    <button class="technology-card"
+                        type="button"
+                        data-topic="aws">
+
+                        <span class="card-number">06</span>
+
+                        <span class="card-icon" aria-hidden="true">06</span>
+
+                        <span class="card-content">
+                            <span class="card-title">AWS</span>
+
+                            <span class="card-description">
+                                Explore cloud computing, AWS services,
+                                infrastructure and cloud architecture.
+                            </span>
+                        </span>
+
+                        <span class="card-arrow" aria-hidden="true">→</span>
+
+                    </button>
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- Individual Learning Path View -->
+        <section id="topic-view" class="topic-view" hidden>
+
+            <button id="back-button" class="back-button" type="button">
+                ← Back to Learning Paths
+            </button>
+
+            <div class="topic-header">
+
+                <p id="topic-label" class="section-label">
+                    LEARNING PATH
+                </p>
+
+                <h2 id="topic-title">Topic Title</h2>
+
+                <p id="topic-description">
+                    Topic description will appear here.
+                </p>
+
+            </div>
+
+
+            <!-- Learning Content -->
+            <section class="topic-content">
+
+                <h3>Learning Path</h3>
+
+                <ul id="topic-lessons" class="lesson-list">
+                    <!-- Learning lessons will be added using JavaScript -->
+                </ul>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- Application Footer -->
+    <footer id="about" class="site-footer">
+
+        <div class="footer-container">
+
+            <p>House of DevOps</p>
+
+            <p>
+                Learn it. Build it. Break it. Understand it.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
